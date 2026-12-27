@@ -1,0 +1,10 @@
+{
+	"admin/network/sfp-speed": {
+		"title": "SFP Port Speed",
+		"order": 44,
+		"action": {
+			"type": "view",
+			"path": "sfp-speed"
+		}
+	}
+}
