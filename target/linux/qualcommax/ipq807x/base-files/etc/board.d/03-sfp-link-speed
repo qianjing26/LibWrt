@@ -1,0 +1,7 @@
+#!/bin/sh
+# er2260t: 默认启用 sfp_link_speed，开机把 SFP+ 口 SerDes 强制到 10gbase_r，
+# 否则 nss-dp syn 口在默认 interface mode 下链路反复 up/down。
+# 恢复备份升级时 rc.d 链接随备份回来；全新刷机走这里。
+[ "$(board_name)" = "tplink,tl-er2260t" ] || exit 0
+/etc/init.d/sfp_link_speed enable >/dev/null 2>&1
+exit 0

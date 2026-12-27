@@ -6,12 +6,12 @@ STOP=90
 USE_PROCD=1
 
 # SFP 接口名与 SSDK 端口号的对应关系（来自 DTS 的 port_id）：
-#   lan5 = dp6_syn = SSDK port 6
-#   lan6 = dp5_syn = SSDK port 5
+#   10ge2 = dp6_syn = SSDK port 6
+#   10ge1 = dp5_syn = SSDK port 5
 sfp_port() {
 	case "$1" in
-	lan5) echo 6 ;;
-	lan6) echo 5 ;;
+	10ge1) echo 5 ;;
+	10ge2) echo 6 ;;
 	*) return 1 ;;
 	esac
 }
